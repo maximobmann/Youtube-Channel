@@ -2,7 +2,11 @@
 
 Faceless video essays about how things work and what happened when people put them to the test.
 
-**[Browse the 15 episode ideas](IDEAS.md)** · **[Read the first episode outline](PILOT.md)**
+**[First video · How a Software Bug Disrupted 911 in Seven States](first-video/README.md)**
+
+The [production brief](first-video/README.md) records the finished **seam** film, including the visual reference, investigation, edit decisions and handoff for future chats. [Production notes](first-video/production.md) · [Seattle comparison](first-video/seattle-thursdays.csv) · [YouTube description and credits](first-video/youtube-description.txt)
+
+[Browse the 15 episode ideas](IDEAS.md) · [Read the aviation pilot outline](PILOT.md)
 
 ## Fern Pink Panthers · production reference
 
