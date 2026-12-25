@@ -4,6 +4,8 @@ Faceless video essays about how things work and what happened when people put th
 
 **[Browse the 15 episode ideas](IDEAS.md)** · **[Read the first episode outline](PILOT.md)**
 
+**[Production study · How fern paces the Pink Panthers documentary](production/fern-pink-panthers/README.md)** · **[Original direction for the 911 film](production/fern-pink-panthers/911.md)**
+
 ## What the channel should feel like
 
 Each episode starts with something a viewer can see but can't quite explain. Why is that plane lined up with four other planes? How do you get a broken cable off the bottom of the Atlantic? Why did a volcano explode sideways?
