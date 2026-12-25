@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The illustrative press has received three requests and issued two tickets." width="1280" height="720" viewBox="0 0 1280 720">
+<title>The illustrative press has received three requests and issued two tickets.</title>
+<rect width="1280" height="720" fill="#101820"/>
+<g fill="#F2EFE7" font-family="Arial, Liberation Sans, sans-serif">
+<text x="96" y="96" font-size="32" font-weight="400" font-family="DejaVu Sans Mono, monospace" fill="#B7C4CC" letter-spacing="3">ILLUSTRATION</text>
+<text x="854" y="96" font-size="32" font-weight="400" font-family="DejaVu Sans Mono, monospace" fill="#B7C4CC" letter-spacing="0">TEST B  /  099</text>
+<path d="M96 137H1184" fill="none" stroke="#495660" stroke-width="2"/>
+<text x="96" y="234" font-size="46" font-weight="400" letter-spacing="0">Requests received</text>
+<text x="717" y="234" font-size="46" font-weight="400" letter-spacing="0">Tickets issued</text>
+<text x="85" y="448" font-size="197" font-weight="400" font-family="DejaVu Sans Mono, monospace" fill="#FFB347" letter-spacing="0">03</text>
+<text x="704" y="448" font-size="197" font-weight="400" font-family="DejaVu Sans Mono, monospace" fill="#F2EFE7" letter-spacing="0">02</text>
+<rect x="632" y="195" width="2" height="283" fill="#435564"/>
+<rect x="96" y="523" width="137" height="13" fill="#FFB347"/>
+<rect x="717" y="523" width="137" height="13" fill="#F2EFE7"/>
+<rect x="253" y="523" width="137" height="13" fill="#FFB347"/>
+<rect x="874" y="523" width="137" height="13" fill="#F2EFE7"/>
+<rect x="410" y="523" width="137" height="13" fill="#FFB347"/>
+<rect x="1033" y="524" width="133" height="11" stroke="#B7C4CC" stroke-width="2" stroke-dasharray="9 7" fill="none"/>
+</g>
+</svg>

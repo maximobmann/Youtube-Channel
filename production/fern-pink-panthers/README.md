@@ -8,6 +8,10 @@ The first time we watch glass break. The second time we can judge a plan. On a t
 
 **The change I would make to the 911 film is to let viewers predict a sound and then withhold it.** Let a small press issue two numbered tickets. On the third cycle the motor continues, the output stays empty and the usual paper snap never comes. Much later the identical shot will let the viewer spot something the backup system could miss. This is an illustration. Seattle’s actual fire records get a separate visual treatment.
 
+## Second study
+
+[How fern makes a busy frame feel clear](typography.md) examines the labels, [narration](language.md), [source documents](documents.md) and [interfaces](screens.md) at frame scale. [Three original layouts](type-tests.md) apply the findings to the 911 episode.
+
 ## Reading and viewing
 
 | Start here | What it gives the edit |

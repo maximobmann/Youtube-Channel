@@ -26,7 +26,7 @@ All times use the continuous film clock. The observations below describe the fin
 
 ## 2. Text arrives in stages
 
-**The first locator.** At 00:00.48 the picture is still clear. By 00:00.56 a sliver of paper is present, around 00:00.64 the first letters are legible and by 00:00.84 the date is mostly assembled. The smaller lower strip follows. By 00:01.28 the date, 9:45 PM and Dubai, UAE are readable. We can see a small junction point at roughly 6% of frame width and fine lines running off the left edge. At 00:01.44 the camera cuts. The label survives. The eye does not need to restart its reading.
+**The first locator.** At 00:00.40 the picture is still clear. A first sliver appears at about 00:00.44. Around 00:00.64 the first letters are legible and by 00:00.84 the date is mostly assembled. The smaller lower strip follows. By 00:01.28 the date, 9:45 PM and Dubai, UAE are readable. We can see a small junction point at roughly 6% of frame width and fine lines running off the left edge. At 00:01.44 the camera cuts. The label survives. The eye does not need to restart its reading.
 
 | Function | Visible construction | Where to inspect |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ All times use the continuous film clock. The observations below describe the fin
 | Reveal a name | A full publication layout goes pale except the two words we need. Their typesetting still belongs to the page. | 13:52.44–55.36 |
 | Measure elapsed time | Gold watch, illuminated numerals and a physical supporting surface. A repeated shape can compare two robberies. | 09:39.88–43.40, 11:19.60 |
 | Mark a new mode | The logo briefly replaces the paper system with deep blue, fine green lines, displaced letter pieces, a centered white wordmark and an iris into a source. | 01:33.96–36.32 |
-| Disclose or credit | Very small edge credits, a fleeting production disclosure, a sponsor marker, then a dark column of names over the final active picture. | 00:53.76, 06:03, 21:21 |
+| Disclose or credit | Very small edge credits, a fleeting production disclosure, a sponsor marker, then a dark column of names over the final active picture. | 00:53.76, 06:19.24, 21:21 |
 
 The locator itself teaches precision. Tokyo begins with a month, London with a day, Dubai with a day and time. On the Dubai reprise the lower line becomes **Wafi Mall, Dubai** in place of **Dubai, UAE**. The design stays familiar while the information gets more specific. We should preserve uncertainty by using only the precision a source supports. Some edge credits in this upload are almost unreadable. Enlarge essential evidence and reconstruction labels for a phone.
 

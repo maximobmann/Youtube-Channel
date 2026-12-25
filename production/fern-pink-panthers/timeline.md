@@ -85,12 +85,12 @@
 
 | Film | Part 1 | What changes | Why it matters |
 | --- | --- | --- | --- |
-| 06:00.68 | 06:00.68 | The board becomes a display at a workstation. The view reveals a seated figure. An AD marker is visible at upper right. | The sponsor inherits the setting and wording of the lead-in. Keep this distinct from the editorial pacing sample. |
+| 06:00.68 | 06:00.68 | The board becomes a display at a workstation. The view reveals a seated figure. | The sponsor inherits the setting and wording of the lead-in. Keep this distinct from the editorial pacing sample. |
 | 06:06.04 | 06:06.04 | The camera continues to reveal other workers and desks behind the first figure. | The growing office illustrates the pitch using the film’s existing style of reconstruction. |
-| 06:15.52 | 06:15.52 | Rows of people and a spreading set of colored app symbols take over. | Scale moves from people to tools. The color range expands conspicuously. |
+| 06:15.52 | 06:15.52 | Rows of people and app symbols take over. An AD marker starts to fade in near 06:18.32. | Scale moves from people to tools. The color range expands conspicuously. |
 | 06:23.00 | 06:23.00 | The user and monitor lead into near-white interface screens. | This resets brightness and replaces narrative geography with a demonstration. |
 | 06:31.00 | 06:31.00 | The view isolates fields, selections and app pages in quick succession. | Several apparent cuts here are reframings of a user interface. They are flagged in the shot list. |
-| 06:38.52 | 06:38.52 | Short changes of page and crop continue. The pitch advances with very little space between phrases. | A poor model for the voice pace of a complex explanation. The visual examples are largely interchangeable. |
+| 06:38.52 | 06:38.52 | Short changes of page and crop continue. The pitch advances with very little space between phrases. | Quick changes work for showing that many tools exist. A viewer would have too little time to learn each operation. |
 | 06:46.00 | 06:46.00 | Calendar and planning views make room for a QR code. A purple end card takes over at 06:52.44. | The scanning target needs a stable position even as other content changes. |
 | 06:53.00 | 06:53.00 | The code and brand hold while the product icon changes. The young man returns at 07:00.72. | The strongest re-entry device is a previously established face. There is no second introduction to the entire film. |
 | 07:00.72 | 07:00.72 | The earlier family composition gives way to a black-and-white political image. A sentence continues through the file split. | The theme of recruitment resumes through a familiar person. Keep the cut at the file boundary but let the thought continue. |
@@ -139,7 +139,7 @@
 | 09:52.00 | 02:44.96 | The hotel lead holds, then the view relocates to Dubai. The stereo difference signal falls away around the transition. | Close one location and open another without two successive spoken summaries. |
 | 10:00.24 | 02:53.20 | Exterior architecture, statues, the decorated interior and an individual store appear in sequence. | Recognizing the atrium from the opening is rewarding. We now have the outside of the building too. |
 | 10:07.28 | 03:00.24 | The jeweler gives way to a dark portrait and eight simple figures on a pink note. | Specify the size of the group while leaving one identity unresolved. This is the spot to remember for 16:21. |
-| 10:15.00 | 03:07.96 | The camera travels down to an irregular white floor plan. One store turns red among many pale outlines. | The small colored shape answers which store before the route competes for attention. |
+| 10:15.00 | 03:07.96 | The camera travels down to a white floor plan with torn edges. One store turns red among many pale outlines. | The small colored shape answers which store before the route competes for attention. |
 | 10:21.00 | 03:13.96 | A supporting photo and dotted arrows establish a direct path across the building. An open sign follows. | Let the eye travel spatially, then add the time constraint. The drawing does not have to explain both at once. |
 | 10:28.00 | 03:20.96 | Restaurant imagery and a camera symbol appear around the route. The viewpoint adjusts to keep them visible. | Three types of risk now share a frame. The viewer can anticipate why speed will matter. |
 | 10:35.00 | 03:27.96 | The whole plan fits again. The voice tightens from a comparison to an emphatic fragment, then stops. | The pullback is the visual summary. The 31.48-second setup ends with a quiet pocket. |
@@ -204,7 +204,7 @@
 | Film | Part 3 | What changes | Why it matters |
 | --- | --- | --- | --- |
 | 15:09.56 | 00:55.32 | The Dubai section of the board returns with burned-car imagery, the anonymous organizer and the team note. | The closed-window explanation from 12:03 now has an investigative consequence. Keep the blank face in view. |
-| 15:16.00 | 01:01.76 | Investigative images, evidence handling and the repeated fingerprint accompany the account of biological traces. | The mix of image types accelerates a list. The print is an illustration of identification, not independent proof of a DNA match. |
+| 15:16.00 | 01:01.76 | Investigative images, evidence handling and the repeated fingerprint accompany the account of biological traces. | The mix of image types accelerates a list. The print illustrates identification. The DNA claim needs its own evidence. |
 | 15:24.12 | 01:09.88 | The map lands on Lyon, with an Interpol emblem and location label. A brief sequence of police imagery follows. | A physical destination gives an international institution a role in this particular case. |
 | 15:32.64 | 01:18.40 | A pale map fills red in selected countries before the earlier robberies return. | Give the geographic extent first. The following fragments let the viewer attach stories to that extent. |
 | 15:39.44 | 01:25.20 | Green glass, a second amber strike, store cameras and a wheel race past in a city-by-city recap. | Two apparently similar hammer views come from visibly different environments. The repeated gesture unifies the sequence. |

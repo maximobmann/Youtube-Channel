@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An illustration of three attempts to report one emergency. None reaches the receiving desk." width="1280" height="720" viewBox="0 0 1280 720">
+<title>An illustration of three attempts to report one emergency. None reaches the receiving desk.</title>
+<rect width="1280" height="720" fill="#101820"/>
+<g fill="#F2EFE7" font-family="Arial, Liberation Sans, sans-serif">
+<text x="100" y="98" font-size="33" font-weight="400" font-family="DejaVu Sans Mono, monospace" fill="#B7C4CC" letter-spacing="3">ILLUSTRATION</text>
+<text x="888" y="98" font-size="33" font-weight="400" font-family="DejaVu Sans Mono, monospace" fill="#B7C4CC" letter-spacing="2">EXAMPLE   01</text>
+<path d="M100 136H1180" fill="none" stroke="#495660" stroke-width="2"/>
+<text x="96" y="245" font-size="74" font-weight="700" letter-spacing="0">One emergency</text>
+<text x="105" y="355" font-size="37" font-weight="400" font-family="DejaVu Sans Mono, monospace" fill="#F2EFE7" letter-spacing="0">Attempt 01</text>
+<path d="M388 343H804" fill="none" stroke="#FFB347" stroke-width="5"/>
+<rect x="790" y="331" width="14" height="28" fill="#FFB347"/>
+<path d="M872 343H931" fill="none" stroke="#52606B" stroke-width="3"/>
+<text x="958" y="355" font-size="36" font-weight="400" fill="#B7C4CC" letter-spacing="0">No delivery</text>
+<text x="105" y="449" font-size="37" font-weight="400" font-family="DejaVu Sans Mono, monospace" fill="#F2EFE7" letter-spacing="0">Attempt 02</text>
+<path d="M388 437H804" fill="none" stroke="#FFB347" stroke-width="5"/>
+<rect x="790" y="425" width="14" height="28" fill="#FFB347"/>
+<path d="M872 437H931" fill="none" stroke="#52606B" stroke-width="3"/>
+<text x="958" y="449" font-size="36" font-weight="400" fill="#B7C4CC" letter-spacing="0">No delivery</text>
+<text x="105" y="543" font-size="37" font-weight="400" font-family="DejaVu Sans Mono, monospace" fill="#F2EFE7" letter-spacing="0">Attempt 03</text>
+<path d="M388 531H804" fill="none" stroke="#FFB347" stroke-width="5"/>
+<rect x="790" y="519" width="14" height="28" fill="#FFB347"/>
+<path d="M872 531H931" fill="none" stroke="#52606B" stroke-width="3"/>
+<text x="958" y="543" font-size="36" font-weight="400" fill="#B7C4CC" letter-spacing="0">No delivery</text>
+
+</g>
+</svg>

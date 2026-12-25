@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two archived Seattle Fire entries for Aid Response at 02:55 PDT with distinct incident numbers." width="1280" height="720" viewBox="0 0 1280 720">
+<title>Two archived Seattle Fire entries for Aid Response at 02:55 PDT with distinct incident numbers.</title>
+<rect width="1280" height="720" fill="#F2EFE7"/>
+<g fill="#101820" font-family="Arial, Liberation Sans, sans-serif">
+<text x="96" y="96" font-size="32" font-weight="400" font-family="DejaVu Sans Mono, monospace" fill="#52606B" letter-spacing="3">DATA GRAPHIC</text>
+<text x="738" y="96" font-size="32" font-weight="400" font-family="DejaVu Sans Mono, monospace" fill="#52606B" letter-spacing="0">10 APR 2014  /  PDT</text>
+<path d="M96 137H1184" fill="none" stroke="#101820" stroke-width="3"/>
+<text x="96" y="208" font-size="38" font-weight="700" letter-spacing="0">Seattle Fire</text>
+<text x="738" y="208" font-size="33" font-weight="400" fill="#52606B" letter-spacing="0">Archived extract</text>
+<path d="M96 255H1184" fill="none" stroke="#B9B8B1" stroke-width="2"/>
+<text x="96" y="338" font-size="68" font-weight="400" font-family="DejaVu Sans Mono, monospace" fill="#101820" letter-spacing="0">02:55</text>
+<text x="421" y="338" font-size="61" font-weight="700" letter-spacing="0">Aid Response</text>
+<path d="M96 379H1184" fill="none" stroke="#B9B8B1" stroke-width="2"/>
+<text x="96" y="462" font-size="68" font-weight="400" font-family="DejaVu Sans Mono, monospace" fill="#101820" letter-spacing="0">02:55</text>
+<text x="421" y="462" font-size="61" font-weight="700" letter-spacing="0">Aid Response</text>
+<path d="M96 506H1184" fill="none" stroke="#101820" stroke-width="3"/>
+<text x="96" y="577" font-size="34" font-weight="400" fill="#52606B" letter-spacing="0">Two distinct incident IDs</text>
+
+</g>
+</svg>
