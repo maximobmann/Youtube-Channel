@@ -2,6 +2,10 @@
 
 **A production study of fern’s Pink Panthers documentary** · All three supplied parts in numerical order · 21:24.28
 
+**[Open the 34-page illustrated study](Fern-Type-and-Language.pdf)** · [Read the second study in Markdown](typography.md) · [Browse the 184 scene notes](timeline.md)
+
+The first six PDF pages compare 18 frames from the reference film. Pages 7, 13, 19 and 25 begin the chapters on typography, narration, documents and interfaces. The original 911 layouts start on page 31. The notes and illustrations work without the source videos.
+
 At **00:00**, a car reverses through a glass entrance. We see three reconstructed angles before a surveillance camera takes over at 00:06.08. At **10:52.96**, we see the car approach the same entrance. This time the surveillance view takes over after just **2.56 seconds**. One whole angle has disappeared. In its place, earlier in the scene, we have learned where the store is, how late the shops stay open and where a camera can see.
 
 The first time we watch glass break. The second time we can judge a plan. On a third pass, the edit stops the getaway and goes back to a closed car window. Now we’re looking for the mistake.

@@ -4,7 +4,13 @@ Faceless video essays about how things work and what happened when people put th
 
 **[Browse the 15 episode ideas](IDEAS.md)** · **[Read the first episode outline](PILOT.md)**
 
-**[Production study · How fern paces the Pink Panthers documentary](production/fern-pink-panthers/README.md)** · **[How the words and graphics work together](production/fern-pink-panthers/typography.md)** · **[Original direction for the 911 film](production/fern-pink-panthers/911.md)**
+## Fern Pink Panthers · production reference
+
+[Start with the study index](production/fern-pink-panthers/README.md) · [Read the illustrated 34-page PDF](production/fern-pink-panthers/Fern-Type-and-Language.pdf)
+
+- [Pacing and shot design](production/fern-pink-panthers/craft.md) · [Scene log](production/fern-pink-panthers/timeline.md) · [Sound](production/fern-pink-panthers/sound.md)
+- [Typography](production/fern-pink-panthers/typography.md) · [Narration](production/fern-pink-panthers/language.md) · [Documents](production/fern-pink-panthers/documents.md) · [Interfaces](production/fern-pink-panthers/screens.md)
+- [Original direction for the 911 film](production/fern-pink-panthers/911.md) · [Three layout tests](production/fern-pink-panthers/type-tests.md)
 
 ## What the channel should feel like
 
