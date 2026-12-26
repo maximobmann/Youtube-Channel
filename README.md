@@ -2,6 +2,20 @@
 
 Faceless video essays about how things work and what happened when people put them to the test.
 
+## Must change for the next video
+
+**The narrator and the viewer are figuring it out together.** Write and deliver the script as if we’re sitting side by side with the same evidence. When a detail deserves a closer look, invite the viewer in with “let’s” or “we.” When the picture already draws the eye, go straight to the discovery.
+
+| Direct instruction | How it should sound |
+| --- | --- |
+| “Now have a look at the bike outside the police station.” | “Let’s take a look at the bike outside the police station.” |
+| “Go back to the park, to the two bikes by the gate. Now cross this little bridge.” | “We’ve seen the two bikes by the gate. Just across the bridge, three people saw a third.” |
+| “Take a look at the date on the report of that last interview.” | “The interview was on the ninth. The report is dated the eighteenth.” |
+
+**Required before the final recording** — Read the transitions aloud with the rough cut. Rewrite any line that gives the viewer a task, such as “look at,” “notice,” or “try finding.” Vary the phrasing so “let’s” stays natural. In the recording, let the emphasis fall on the clue and give the viewer a beat to spot it.
+
+## Finished films
+
 **[First video · How a Software Bug Disrupted 911 in Seven States](first-video/README.md)**
 
 The [production brief](first-video/README.md) records the finished **seam** film, including the visual reference, investigation, edit decisions and handoff for future chats. [Production notes](first-video/production.md) · [Seattle comparison](first-video/seattle-thursdays.csv) · [YouTube description and credits](first-video/youtube-description.txt)
@@ -36,7 +50,7 @@ The subjects can range from aviation and internet infrastructure to history, eng
 2. Sketch the one visual that would make the answer click. If that fails, rethink the angle before writing a full script.
 3. Open on a specific moment. Give viewers enough context to make a prediction, then show the evidence that explains what happened.
 4. Use AI to organize sources, compare accounts, propose storyboards, draft animation code and check captions. Verify claims against the originals. Keep a record of the source, page or timestamp, and usage rights for every borrowed asset.
-5. Record a rough narration and cut it against sketches. Spend time on polished animation only where motion, scale or perspective matters. Label reconstructions and distinguish documented facts from interpretation.
+5. Record a rough narration and cut it against sketches. Run the [required narration check](#must-change-for-the-next-video) before the final take. Spend time on polished animation only where motion, scale or perspective matters. Label reconstructions and distinguish documented facts from interpretation.
 6. Watch the cut on a phone. Check names, dates, units, pronunciation, legibility and audio. Publish sources in the description. Track where viewers leave and which questions they ask afterward.
 
 Start with three episodes in different fields. Reuse the production tools, then decide which subjects deserve a second episode based on viewer response and the time each took to produce.
