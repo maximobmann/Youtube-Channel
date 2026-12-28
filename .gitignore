@@ -1,0 +1,6 @@
+# Local video toolchain, project media and exports
+/.video/
+/media/
+/renders/
+*.blend[0-9]*
+__pycache__/

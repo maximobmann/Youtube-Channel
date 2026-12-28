@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+set -euo pipefail
+root=$(cd "$(dirname "$0")" && pwd)
+bin="$root/.video/bin"
+python="$root/.video/venv/bin/python"
+export PATH="$bin:$root/.video/venv/bin:$PATH"
+
+case "${1:-help}" in
+    setup) exec bash "$root/tools/video/setup.sh" ;;
+    help|-h|--help)
+        echo "Usage: ./video {setup|check|blender|python|ffmpeg|ffprobe|export} [arguments]"
+        echo "       ./video export 'renders/%04d.png' film.mp4 [mix.wav]"
+        exit 0 ;;
+esac
+for program in "$bin/blender" "$bin/ffmpeg" "$bin/ffprobe" "$python"; do
+    [[ -x $program ]] || { echo "Run ./video setup first." >&2; exit 1; }
+done
+
+action=$1
+shift
+case "$action" in
+    blender|ffmpeg|ffprobe) exec "$bin/$action" "$@" ;;
+    python) exec "$python" "$@" ;;
+    check) exec "$python" "$root/tools/video/check.py" ;;
+    export)
+        [[ $# == 2 || $# == 3 ]] || { "$0" help; exit 2; }
+        audio=()
+        if [[ $# == 3 ]]; then
+            audio=(-i "$3" -map 0:v:0 -map 1:a:0 -c:a aac -b:a 320k -ar 48000 -ac 2)
+        fi
+        exec "$bin/ffmpeg" -hide_banner -n -framerate "${FPS:-24}" -i "$1" "${audio[@]}" \
+            -vf scale=out_color_matrix=bt709:out_range=tv:out_transfer=bt709:out_primaries=bt709 -pix_fmt yuv420p \
+            -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv \
+            -c:v libx264 -crf 16 -preset slow -movflags +faststart -f mp4 "$2" ;;
+    *) "$0" help; exit 2 ;;
+esac

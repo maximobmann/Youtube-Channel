@@ -14,6 +14,10 @@ Faceless video essays about how things work and what happened when people put th
 
 **Required before the final recording** — Read the transitions aloud with the rough cut. Rewrite any line that gives the viewer a task, such as “look at,” “notice,” or “try finding.” Vary the phrasing so “let’s” stays natural. In the recording, let the emphasis fall on the clue and give the viewer a beat to spot it.
 
+## Video production
+
+[Install Blender, FFmpeg and the Python tools](tools/video/README.md) on Linux with `./video setup`. Open Blender with `./video blender` or test a render with `./video check`.
+
 ## Finished films
 
 **[First video · How a Software Bug Disrupted 911 in Seven States](first-video/README.md)**
