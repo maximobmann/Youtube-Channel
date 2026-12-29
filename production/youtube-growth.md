@@ -33,6 +33,17 @@
 3. **Make the answer stick.** Replay the same approach with the verified lighting cues marked. The viewer should now be able to explain the mistake in their own words.
 4. **Offer a reason to return.** Once both films are public, try an [end screen](https://support.google.com/youtube/answer/6388789?hl=en) pointing to the [911 investigation](../first-video/README.md). How could thousands of calls fail across seven states while Seattle’s dispatch log looked ordinary?
 
+### Two tests for the finished films
+
+**Would a stranger care more about the cause or the callers?** For [the 911 film](../first-video/README.md), keep the red desk thumbnail fixed and compare two titles.
+
+- **Cause** — *How a Software Bug Disrupted 911 in Seven States* (current)
+- **Callers** — *Why Over 6,600 Calls to 911 Never Got Through* (proposed)
+
+The second title promises the caller’s experience. The woman in Everett who tried 37 times gives that number a human scale. If eligible, use [Studio’s A/B test](https://support.google.com/youtube/answer/16391400?hl=en) to compare watch time share. If the result is inconclusive, leave the question open.
+
+**How soon should we see the clock?** The [Room 308 cover](room-308/README.md) shows **21:41**. The film opens on a suitcase and reaches the lift at **3:01**. Try a rough cut with a brief glimpse of the lift timestamp before the interview. Show each version to different first-time viewers. After 30 seconds, ask what they expect the film to explain. Keep the version that makes the question clearer without implying the camera recorded the exact time of death.
+
 ### What to change after publishing
 
 Compare similar films at the same age and separate Browse, Suggested and Search. Treat each pattern as a clue.
@@ -44,3 +55,5 @@ Compare similar films at the same age and separate Browse, Suggested and Search.
 | People click and leave in the [first 30 seconds](https://support.google.com/youtube/answer/9314415?hl=en) | Find the first moment the promised scene appears. Try moving it ahead of the background explanation. |
 | Impressions and views rise while [click-through rate](https://support.google.com/youtube/answer/16767369?hl=en) falls | A broader audience can do this. Keep a working cover while checking where the new views came from. |
 | One film draws newcomers but [few come back](https://support.google.com/youtube/answer/13615784?hl=en) | Try a follow-up that answers a question those viewers asked. Track end-screen clicks separately from people returning over time. |
+
+**Why a lower click rate can still mean growth.** Imagine 10,000 impressions at 5% yield 500 views. At 50,000 impressions, even 3% yields 1,500 views. That’s three times as many views from impressions. Check [new viewers](https://support.google.com/youtube/answer/10246996?hl=en) separately to see whether the film reached more people who were new to the channel.
