@@ -18,6 +18,15 @@ Before full production the AI must test three major changes across story, pictur
 
 **Whenever “seam” appears in a video, pair it with the actual red profile icon for the whole appearance.** [Download the combined transparent graphic](brand/seam-lockup.png) or [use the compositor and check the exported video](brand/README.md).
 
+## Getting recommended and gaining viewers
+
+> [!IMPORTANT]
+> **No setting guarantees a push.** Give a stranger a reason to click, show the promised scene in the opening, then return to it once the viewer can explain what happened.
+
+For the [aviation pilot](PILOT.md), put four waiting planes in the thumbnail. Open on the same approach. By the replay, the viewer should understand how a taxiway could look like a runway.
+
+[Read the Radde video summary and Studio checks](production/youtube-growth.md) · [Use impressions, clicks and retention to decide what to change](production/youtube-growth.md#what-to-change-after-publishing)
+
 ## Must change for the next video
 
 **The narrator and the viewer are figuring it out together.** Write and deliver the script as if we’re sitting side by side with the same evidence. When a detail deserves a closer look, invite the viewer in with “let’s” or “we.” When the picture already draws the eye, go straight to the discovery.
