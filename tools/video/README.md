@@ -11,6 +11,29 @@ Setup verifies downloads for Blender 5.3.1, FFmpeg 9.1 with FFprobe and uv. It c
 
 Keep local scenes and sources in `media/` and generated frames and masters in `renders/`. Git ignores these folders and `.video/`. Back up your media separately. The [first film’s edit and original scenes](../../first-video/production.md) are stored separately from this repository.
 
+## Producing a channel episode
+
+Start with the [latest handoff](../../production/latest.json) and [improvement workflow](../../production/workflow/README.md). Use the production wrapper for each new episode after testing three major and five smaller changes. Replace the example name and paths with those for the episode.
+
+```bash
+./video plan next-film
+# Fill in the plan and save one prototype per change in media/episodes/next-film/proof/.
+./video preflight next-film
+./video episode next-film blender
+./video episode next-film export 'renders/next-film/%04d.png' renders/next-film.mp4 media/episodes/next-film/mix.wav
+# Watch and listen, then add final checks and credit coordinates to the same plan.
+./video review next-film renders/next-film.mp4
+```
+
+[Channel artwork](../../brand/README.md) includes the paired red icon and name. To verify the installation against the actual process film, run the tests and the encoded-frame check.
+
+```bash
+./video python tools/video/test_episode.py
+./video check-brand production/room-308/process.mp4 production/room-308/process-brand.json
+```
+
+The underlying tools below support experiments, setup and working on individual shots. The episode wrapper runs the pre-production checks before starting those tools.
+
 ## Verify the installation
 
 ```bash

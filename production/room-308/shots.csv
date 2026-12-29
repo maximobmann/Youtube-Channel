@@ -1,0 +1,112 @@
+Event,In · 24 fps,Out · exclusive,Frames,Type,Picture,"Local scene name, source link or still IDs",First source frame · one based,Transition in,Transition frames
+1,00:00:00:00,00:00:05:16,136,Blender,table/record,Blender/table-record.blend,1,cut,0
+2,00:00:05:16,00:00:09:09,89,Pexels,city/33637387,https://www.pexels.com/video/aerial-night-view-of-auckland-city-lights-33637387/,,dissolve,6
+3,00:00:09:09,00:00:14:08,119,Police interview,Police interview still from a video thumbnail. Interviewer seen from behind.,39,,dim,7
+4,00:00:14:08,00:00:18:15,103,Blender,case/wheels,Blender/case-wheels.blend,3,cut,0
+5,00:00:18:15,00:00:22:23,104,Blender,table/glass,Blender/table-glass.blend,20,cut,0
+6,00:00:22:23,00:00:28:13,134,Blender,case/isolated,Blender/case-isolated.blend,9,cut,0
+7,00:00:28:13,00:00:33:06,113,Blender,lift/arrival,Blender/lift-arrival.blend,4,lift,11
+8,00:00:33:06,00:00:38:05,119,Blender,table/files,Blender/table-files.blend,9,cut,0
+9,00:00:38:05,00:00:43:22,137,Blender,case/hardware,Blender/case-hardware.blend,4,cut,0
+10,00:00:43:22,00:00:47:06,80,Graphics,How many times did he buy it?,Channel graphics,,cut,0
+11,00:00:47:06,00:00:55:08,194,Graphics,Room 308,Channel graphics,,cut,0
+12,00:00:55:08,00:01:01:17,153,Pexels,city/30833643,https://www.pexels.com/video/stunning-auckland-city-skyline-on-a-clear-day-30833643/,,pale,8
+13,00:01:01:17,00:01:07:00,127,CCTV,"Grace leaving Base Backpackers, seen from behind.",11,,cut,0
+14,00:01:07:00,00:01:13:00,144,Pexels,city/3473602,https://www.pexels.com/video/an-out-of-focus-footage-of-a-christmas-lights-3473602/,,dissolve,12
+15,00:01:13:00,00:01:22:22,238,Portrait,Grace’s portrait selfie.,42,,gold,15
+16,00:01:22:22,00:01:29:08,154,Portrait,Grace Millane at graduation.,10 · 56,,cut,0
+17,00:01:29:08,00:01:34:13,125,Pexels,city/30833643,https://www.pexels.com/video/stunning-auckland-city-skyline-on-a-clear-day-30833643/,,dissolve,12
+18,00:01:34:13,00:01:39:00,107,Pexels,city/3473602,https://www.pexels.com/video/an-out-of-focus-footage-of-a-christmas-lights-3473602/,,dissolve,14
+19,00:01:39:00,00:01:43:07,103,Blender,table/eye,Blender/table-eye.blend,8,dim,10
+20,00:01:43:07,00:01:49:03,140,CCTV,"Meeting at the SkyCity Christmas tree, wide shot.",14,,cut,0
+21,00:01:49:03,00:01:54:14,131,CCTV,Kempson outside the Bluestone bar by a picnic table before meeting Grace.,13,,cut,0
+22,00:01:54:14,00:01:59:09,115,CCTV,Grace and Kempson pass a display car in SkyCity.,15,,cut,0
+23,00:01:59:09,00:02:03:05,92,Graphics,Three venues,Channel graphics,,dim,6
+24,00:02:03:05,00:02:09:00,139,CCTV,Grace and Kempson at the bar with menus at Andy’s Burger and Bar.,16,,cut,0
+25,00:02:09:00,00:02:18:08,224,3D map,earth/cross,OpenStreetMap and Mapzen,,night,8
+26,00:02:18:08,00:02:21:04,68,Graphics,A message and a comment,Channel graphics,,cut,0
+27,00:02:21:04,00:02:26:21,137,Blender,phone/bar,Blender/phone-bar.blend,1,cut,0
+28,00:02:26:21,00:02:32:00,123,Graphics,Message,Channel graphics,,dim,6
+29,00:02:32:00,00:02:37:22,142,CCTV,Kempson sitting alone at the Bluestone bar.,22,,cut,0
+30,00:02:37:22,00:02:43:16,138,Blender,phone/online,Blender/phone-online.blend,2,cut,0
+31,00:02:43:16,00:02:48:23,127,Blender,phone/clock,Blender/phone-clock.blend,4,cut,0
+32,00:02:48:23,00:02:53:16,113,Graphics,Comment,Channel graphics,,night,6
+33,00:02:53:16,00:03:01:03,179,3D map,earth/lane,OpenStreetMap and Mapzen,,cut,0
+34,00:03:01:03,00:03:06:23,140,CCTV,Grace and Kempson enter CityLife Hotel through glass doors with Christmas decals.,24,,lift,9
+35,00:03:06:23,00:03:12:02,123,Blender,lift/stairs,Blender/lift-stairs.blend,1,cut,0
+36,00:03:12:02,00:03:15:10,80,Blender,lift/button,Blender/lift-button.blend,10,cut,0
+37,00:03:15:10,00:03:22:19,177,CCTV,Grace and Kempson in the hotel lift on 1 December 2018. Display reads 1.,25,,dim,7
+38,00:03:22:19,00:03:26:17,94,Blender,lift/reveal,Blender/lift-reveal.blend,2,cut,0
+39,00:03:26:17,00:03:33:12,163,Blender,lift/walk2,Blender/lift-walk2.blend,2,lift,9
+40,00:03:33:12,00:03:40:19,175,Blender,phone/incoming,Blender/phone-incoming.blend,1,cut,0
+41,00:03:40:19,00:03:45:19,120,Pexels,city/35180825,https://www.pexels.com/video/rainy-night-city-lights-bokeh-background-35180825/,,dissolve,5
+42,00:03:45:19,00:03:51:12,137,Archive montage,Police appeal,51,,dim,9
+43,00:03:51:12,00:03:57:04,136,Blender,table/room,Blender/table-room.blend,7,pale,7
+44,00:03:57:04,00:04:02:04,120,Police interview,Police interview still from a video thumbnail. Interviewer seen from behind.,39,,cut,0
+45,00:04:02:04,00:04:06:19,111,Blender,table/cup,Blender/table-cup.blend,1,cut,0
+46,00:04:06:19,00:04:12:16,141,Blender,table/still,Blender/table-still.blend,13,dissolve,8
+47,00:04:12:16,00:04:18:21,149,Graphics,Steak,Channel graphics,,night,8
+48,00:04:18:21,00:04:24:12,135,Blender,table/quiet,Blender/table-quiet.blend,8,cut,0
+49,00:04:24:12,00:04:29:17,125,Graphics,Ten o’clock,Channel graphics,,dim,8
+50,00:04:29:17,00:04:36:21,172,Graphics,Sunday rewind,Channel graphics,,cut,0
+51,00:04:36:21,00:04:42:09,132,CCTV,Kempson by himself in the lift on the morning of 2 December. Display reads 3.,28,,dim,5
+52,00:04:42:09,00:04:48:05,140,CCTV,Kempson seen from behind leaving a shop with a grey suitcase.,29,,cut,0
+53,00:04:48:05,00:04:53:09,124,Blender,case/latch,Blender/case-latch.blend,7,cut,0
+54,00:04:53:09,00:04:59:22,157,Graphics,Mismatch,Channel graphics,,night,8
+55,00:04:59:22,00:05:05:00,122,Police interview,Police interview still from a video thumbnail. Interviewer seen from behind.,39,,cut,0
+56,00:05:05:00,00:05:10:00,120,Blender,table/glass,Blender/table-glass.blend,7,cut,0
+57,00:05:10:00,00:05:16:22,166,CCTV,Kempson entering a supermarket.,30,,dim,5
+58,00:05:16:22,00:05:22:22,144,Police image,Police photograph of red Toyota,47 · 46,,cut,0
+59,00:05:22:22,00:05:28:05,127,Pexels,city/38778400,https://www.pexels.com/video/bustling-urban-street-in-auckland-new-zealand-38778400/,,cut,0
+60,00:05:28:05,00:05:32:01,92,Blender,lift/button,Blender/lift-button.blend,1,cut,0
+61,00:05:32:01,00:05:41:10,225,CCTV,Grace and Kempson in the hotel lift on 1 December 2018. Display reads 1.,25,,lift,12
+62,00:05:41:10,00:05:48:12,170,CCTV,Kempson in hotel lift with a hired carpet cleaner on 2 December. Display reads 1.,34,,cut,0
+63,00:05:48:12,00:05:54:00,132,CCTV,Kempson in hotel lift with a hired carpet cleaner on 2 December. Display reads 1.,25 · 34,,cut,0
+64,00:05:54:00,00:05:58:12,108,Blender,lift/arrival,Blender/lift-arrival.blend,6,cut,0
+65,00:05:58:12,00:06:03:06,114,CCTV,Kempson with a trolley in a lift on the evening of 2 December. Display reads 3.,35,,dim,5
+66,00:06:03:06,00:06:06:06,72,Graphics,Two suitcases,Channel graphics,,cut,0
+67,00:06:06:06,00:06:14:02,188,CCTV,Red Toyota rental at a car park barrier.,36,,cut,0
+68,00:06:14:02,00:06:21:14,180,Pexels,city/18222676,https://www.pexels.com/video/a-car-with-rain-on-the-windshield-and-traffic-lights-18222676/,,night,8
+69,00:06:21:14,00:06:24:14,72,CCTV,Hardware shop.,37,,cut,0
+70,00:06:24:14,00:06:34:18,244,3D map,earth/coast,OpenStreetMap and Mapzen,,night,8
+71,00:06:34:18,00:06:36:02,32,Graphics,Waitākere Ranges,Channel graphics,,cut,0
+72,00:06:36:02,00:06:40:22,116,Blender,table/record,Blender/table-record.blend,28,cut,0
+73,00:06:40:22,00:06:45:20,118,Blender,lift/plaque,Blender/lift-plaque.blend,1,dim,6
+74,00:06:45:20,00:06:53:20,192,3D map,earth/ranges,OpenStreetMap and Mapzen,,cut,0
+75,00:06:53:20,00:06:59:18,142,Scene photograph,Officers at the search site on Scenic Drive,61,,dim,5
+76,00:06:59:18,00:07:06:15,165,Pexels,city/14386849,https://www.pexels.com/video/aerial-view-of-a-misty-forest-14386849/,,dissolve,10
+77,00:07:06:15,00:07:12:19,148,Archive montage,Evidence,16 · 29 · 36 · 37 · 47 · 61,,night,11
+78,00:07:12:19,00:07:19:09,158,3D map,earth/forest,OpenStreetMap and Mapzen,,cut,0
+79,00:07:19:09,00:07:22:07,70,Graphics,Before the car,Channel graphics,,dim,8
+80,00:07:22:07,00:07:28:19,156,Room photograph,CityLife hotel room with unmade bed and bedside lights.,26,,lift,10
+81,00:07:28:19,00:07:35:07,156,Blender,phone/request,Blender/phone-request.blend,2,cut,0
+82,00:07:35:07,00:07:40:08,121,3D map,earth/search,OpenStreetMap and Mapzen,,cut,0
+83,00:07:40:08,00:07:50:09,241,Graphics,Lift and phone records,Channel graphics,,night,12
+84,00:07:50:09,00:07:56:06,141,Court document,"Extract from the reasons in Kempson v R, paragraph 3",https://www.courtsofnz.govt.nz/assets/cases/2021/2021-NZSC-74.pdf,,pale,6
+85,00:07:56:06,00:08:02:00,138,Blender,lift/inside,Blender/lift-inside.blend,1,cut,0
+86,00:08:02:00,00:08:07:17,137,Blender,table/quiet,Blender/table-quiet.blend,7,dissolve,6
+87,00:08:07:17,00:08:16:12,211,Blender,lift/signal,Blender/lift-signal.blend,4,lift,10
+88,00:08:16:12,00:08:21:12,120,Blender,case/threshold,Blender/case-threshold.blend,2,cut,0
+89,00:08:21:12,00:08:27:21,153,Blender,case/drift,Blender/case-drift.blend,5,cut,0
+90,00:08:27:21,00:08:32:21,120,Blender,case/reveal,Blender/case-reveal.blend,1,cut,0
+91,00:08:32:21,00:08:38:09,132,CCTV,Kempson with a trolley in a lift on the evening of 2 December. Display reads 3.,35,,cut,0
+92,00:08:38:09,00:08:44:08,143,Blender,case/identical,Blender/case-identical.blend,1,cut,0
+93,00:08:44:08,00:08:50:09,145,3D map,earth/block,OpenStreetMap and Mapzen,,dim,6
+94,00:08:50:09,00:08:56:19,154,Archive montage,Sequence,29 · 34 · 36,,cut,0
+95,00:08:56:19,00:09:00:07,84,Blender,lift/plaque,Blender/lift-plaque.blend,34,cut,0
+96,00:09:00:07,00:09:06:21,158,Blender,court/hearing,Blender/court-hearing.blend,3,dim,9
+97,00:09:06:21,00:09:12:05,128,Blender,court/defence,Blender/court-defence.blend,3,cut,0
+98,00:09:12:05,00:09:18:21,160,Blender,court/crown,Blender/court-crown.blend,2,cut,0
+99,00:09:18:21,00:09:28:00,219,Press image,Jesse Kempson at sentencing.,9,,night,8
+100,00:09:28:00,00:09:35:12,180,Blender,court/decision,Blender/court-decision.blend,3,cut,0
+101,00:09:35:12,00:09:43:13,193,Graphics,Appeal,Channel graphics,,cut,0
+102,00:09:43:13,00:09:49:15,146,Pexels,city/3473602,https://www.pexels.com/video/an-out-of-focus-footage-of-a-christmas-lights-3473602/,,gold,17
+103,00:09:49:15,00:09:57:00,177,Campaign photograph,Colourful handbags collected by the Love Grace Handbag Appeal.,43,,dim,11
+104,00:09:57:00,00:10:03:17,161,Campaign photograph,EDAN Lincs collage with the original flower tag on a donated bag in upper-left detail.,45,,cut,0
+105,00:10:03:17,00:10:11:11,186,Blender,appeal/care,Blender/appeal-care.blend,1,gold,11
+106,00:10:11:11,00:10:16:02,111,Graphics,Total,Channel graphics,,cut,0
+107,00:10:16:02,00:10:21:14,132,Campaign photograph,Colourful handbags collected by the Love Grace Handbag Appeal.,43,,cut,0
+108,00:10:21:14,00:10:38:17,411,Logo,Official Love Grace charity logo with painted flower and handwritten Love Grace x.,45 · 44,,gold,17
+109,00:10:38:17,00:10:46:11,186,Portrait,Smiling portrait of Grace with a red napkin in the foreground.,41,,pale,16
+110,00:10:46:11,00:10:53:10,167,Graphics,Source credits,Channel graphics,,dissolve,14
+111,00:10:53:10,00:11:02:01,207,Graphics,Production credits,Channel graphics,,dissolve,10

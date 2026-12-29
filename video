@@ -10,6 +10,8 @@ case "${1:-help}" in
     help|-h|--help)
         echo "Usage: ./video {setup|check|blender|python|ffmpeg|ffprobe|export} [arguments]"
         echo "       ./video export 'renders/%04d.png' film.mp4 [mix.wav]"
+        echo "       ./video plan NAME | preflight NAME | episode NAME {python|blender|ffmpeg|export} ..."
+        echo "       ./video brand FILE.png | check-brand MOVIE REPORT.json | review NAME MOVIE"
         exit 0 ;;
 esac
 for program in "$bin/blender" "$bin/ffmpeg" "$bin/ffprobe" "$python"; do
@@ -21,6 +23,21 @@ shift
 case "$action" in
     blender|ffmpeg|ffprobe) exec "$bin/$action" "$@" ;;
     python) exec "$python" "$@" ;;
+    plan|preflight|review) exec "$python" "$root/tools/video/episode.py" "$action" "$@" ;;
+    brand) exec "$python" "$root/tools/video/seam_brand.py" "$@" ;;
+    check-brand) exec "$python" "$root/tools/video/check_brand.py" "$@" ;;
+    episode)
+        if [[ $# -lt 2 ]]; then echo "Usage: ./video episode NAME COMMAND [arguments]" >&2; exit 2; fi
+        name=$1
+        shift
+        case "$1" in
+            python|blender|ffmpeg|export) ;;
+            *) echo "Choose python, blender, ffmpeg or export" >&2; exit 2 ;;
+        esac
+        "$python" "$root/tools/video/episode.py" preflight "$name"
+        export SEAM_EPISODE="$name"
+        exec "$root/video" "$@"
+        ;;
     check) exec "$python" "$root/tools/video/check.py" ;;
     export)
         [[ $# == 2 || $# == 3 ]] || { "$0" help; exit 2; }

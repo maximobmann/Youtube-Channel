@@ -1,0 +1,93 @@
+{
+  "episode": "next-film",
+  "reference": "room-308",
+  "question": "",
+  "source_leads": [
+    "",
+    ""
+  ],
+  "changes": [
+    {
+      "size": "major",
+      "area": "story",
+      "baseline_detail": "",
+      "change": "",
+      "test": "",
+      "evidence": "",
+      "observed": "",
+      "final_check": ""
+    },
+    {
+      "size": "major",
+      "area": "picture",
+      "baseline_detail": "",
+      "change": "",
+      "test": "",
+      "evidence": "",
+      "observed": "",
+      "final_check": ""
+    },
+    {
+      "size": "major",
+      "area": "sound",
+      "baseline_detail": "",
+      "change": "",
+      "test": "",
+      "evidence": "",
+      "observed": "",
+      "final_check": ""
+    },
+    {
+      "size": "small",
+      "area": "",
+      "baseline_detail": "",
+      "change": "",
+      "test": "",
+      "evidence": "",
+      "observed": "",
+      "final_check": ""
+    },
+    {
+      "size": "small",
+      "area": "",
+      "baseline_detail": "",
+      "change": "",
+      "test": "",
+      "evidence": "",
+      "observed": "",
+      "final_check": ""
+    },
+    {
+      "size": "small",
+      "area": "",
+      "baseline_detail": "",
+      "change": "",
+      "test": "",
+      "evidence": "",
+      "observed": "",
+      "final_check": ""
+    },
+    {
+      "size": "small",
+      "area": "",
+      "baseline_detail": "",
+      "change": "",
+      "test": "",
+      "evidence": "",
+      "observed": "",
+      "final_check": ""
+    },
+    {
+      "size": "small",
+      "area": "",
+      "baseline_detail": "",
+      "change": "",
+      "test": "",
+      "evidence": "",
+      "observed": "",
+      "final_check": ""
+    }
+  ],
+  "brand_review": "",
+  "brand_spans": null
+}

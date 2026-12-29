@@ -2,6 +2,22 @@
 
 Faceless video essays about how things work and what happened when people put them to the test.
 
+## Latest film · The Murder Between Two Timestamps
+
+[![Making Room 308 · The channel mark and a red edge of light around the hotel door](production/room-308/poster.jpg)](https://github.com/maximobmann/Youtube-Channel/raw/refs/heads/main/production/room-308/process.mp4)
+
+**[Watch or download Making Room 308](https://github.com/maximobmann/Youtube-Channel/raw/refs/heads/main/production/room-308/process.mp4)** · 2:34 · 1080p · 24 fps · [Transcript](production/room-308/transcript.md) · [English captions](production/room-308/process.en.srt)
+
+The red light around a hotel door becomes the frame around a suitcase. [Inside the edit](production/room-308/README.md) shows how that cut works, where the two timestamps came from and what changed in the suspense mix. The [shot list](production/room-308/shots.csv) and [source register](production/room-308/sources.csv) make the film searchable by timecode.
+
+## Making the next episode
+
+**[Start the improvement phase](production/workflow/README.md)** · [Eight examples](production/workflow/examples.md) · [Plan template](production/workflow/plan.json) · [Latest reference](production/latest.json)
+
+Before full production the AI must test three major changes across story, picture and sound and five smaller changes. Each needs its own comparison and result. Run `./video plan NAME` to start. Run `./video preflight NAME` before production and `./video review NAME MOVIE` after the final cut.
+
+**Whenever “seam” appears in a video, pair it with the actual red profile icon for the whole appearance.** [Download the combined transparent graphic](brand/seam-lockup.png) or [use the compositor and check the exported video](brand/README.md).
+
 ## Must change for the next video
 
 **The narrator and the viewer are figuring it out together.** Write and deliver the script as if we’re sitting side by side with the same evidence. When a detail deserves a closer look, invite the viewer in with “let’s” or “we.” When the picture already draws the eye, go straight to the discovery.
@@ -19,6 +35,8 @@ Faceless video essays about how things work and what happened when people put th
 [Install Blender, FFmpeg and the Python tools](tools/video/README.md) on Linux with `./video setup`. Open Blender with `./video blender` or test a render with `./video check`.
 
 ## Finished films
+
+**[Room 308 · The Murder Between Two Timestamps](production/room-308/README.md)** · [The McNally review that shaped it](production/room-308/mcnally-review.md) · [Process film](production/room-308/process.mp4)
 
 **[First video · How a Software Bug Disrupted 911 in Seven States](first-video/README.md)**
 
@@ -45,10 +63,12 @@ The subjects can range from aviation and internet infrastructure to history, eng
 - **Length** — Start around 10–15 minutes. End sooner if the question is answered.
 - **Voice** — Calm, curious and conversational. Assume a smart viewer with no technical background. Introduce jargon only when it helps explain something.
 - **Look** — Dark backgrounds, warm white type, one accent color for the important detail. Mix archival material, maps, simple diagrams and occasional cinematic 3D reconstructions.
-- **Sound** — Clear narration, selective ambient sound and room for silence. Let key moments breathe.
-- **Packaging** — One question in the title, one clue in the thumbnail. A viewer should be able to recognize the subject on a phone.
+- **Sound** — Keep the words clear over a layered score, room sound and timed accents. Let a recurring sound disappear just before a reveal.
+- **Packaging** — One intriguing idea in the title and a complementary clue in the thumbnail. A viewer should be able to recognize the subject on a phone.
 
 ## A repeatable way to make an episode
+
+Use this outline with the [required pre-production trials and final review](production/workflow/README.md).
 
 1. Write the question and a provisional one-sentence answer. Find the strongest original record and an independent account. Change the premise if the evidence disagrees.
 2. Sketch the one visual that would make the answer click. If that fails, rethink the angle before writing a full script.
@@ -57,4 +77,4 @@ The subjects can range from aviation and internet infrastructure to history, eng
 5. Record a rough narration and cut it against sketches. Run the [required narration check](#must-change-for-the-next-video) before the final take. Spend time on polished animation only where motion, scale or perspective matters. Label reconstructions and distinguish documented facts from interpretation.
 6. Watch the cut on a phone. Check names, dates, units, pronunciation, legibility and audio. Publish sources in the description. Track where viewers leave and which questions they ask afterward.
 
-Start with three episodes in different fields. Reuse the production tools, then decide which subjects deserve a second episode based on viewer response and the time each took to produce.
+Keep the production notes for each film. Use viewer response and the time each took to decide which subjects deserve a second episode.

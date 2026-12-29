@@ -1,0 +1,224 @@
+1
+00:00:00,250 --> 00:00:03,125
+[A low rumble builds, then drops away.]
+
+2
+00:00:03,250 --> 00:00:05,667
+[A metallic rush as the room changes.]
+
+3
+00:00:05,917 --> 00:00:09,875
+[Low strings]
+
+4
+00:00:10,417 --> 00:00:12,333
+On one side of that cut,
+
+5
+00:00:12,500 --> 00:00:14,042
+we’re in a hotel corridor.
+
+6
+00:00:14,292 --> 00:00:17,000
+On the other, we’re looking at a suitcase.
+
+7
+00:00:17,333 --> 00:00:20,125
+We built the two shots separately
+in Blender
+
+8
+00:00:20,417 --> 00:00:22,292
+and lined up the red light.
+
+9
+00:00:23,042 --> 00:00:24,500
+Before we made Room 308,
+
+10
+00:00:24,542 --> 00:00:27,250
+we went back through our film
+about Natalie McNally.
+
+11
+00:00:27,750 --> 00:00:29,625
+We came away with 50 notes.
+
+12
+00:00:30,333 --> 00:00:31,875
+One thing kept bothering us.
+
+13
+00:00:32,417 --> 00:00:34,917
+Every photograph seemed
+to creep towards you.
+
+14
+00:00:35,750 --> 00:00:38,208
+This time, we held the picture still
+
+15
+00:00:38,292 --> 00:00:40,292
+and gave the movement to the next shot.
+
+16
+00:00:41,708 --> 00:00:44,958
+For each image, we wrote down
+what it could actually tell us.
+
+17
+00:00:45,917 --> 00:00:47,625
+At 9:41 that night,
+
+18
+00:00:47,750 --> 00:00:49,958
+a lift camera recorded Grace Millane.
+
+19
+00:00:50,667 --> 00:00:52,625
+At 1:29 the following morning,
+
+20
+00:00:52,792 --> 00:00:54,458
+there was an internet search.
+
+21
+00:00:55,375 --> 00:00:56,667
+That gave us a window.
+
+22
+00:00:57,125 --> 00:00:59,875
+The exact time of her death
+is still unknown.
+
+23
+00:01:01,667 --> 00:01:04,458
+We cut the narration into 30 passages
+
+24
+00:01:04,917 --> 00:01:06,833
+and left room for the eye to catch up.
+
+25
+00:01:07,250 --> 00:01:10,042
+There are 111 shots in the finished edit.
+
+26
+00:01:10,625 --> 00:01:12,333
+At 24 frames a second,
+
+27
+00:01:12,542 --> 00:01:16,458
+each frame lines up with exactly
+2,000 audio samples.
+
+28
+00:01:17,125 --> 00:01:20,375
+The first mix felt a little too quiet
+in between the words.
+
+29
+00:01:20,792 --> 00:01:22,250
+Here’s the same moment twice.
+
+30
+00:01:23,000 --> 00:01:25,500
+There’s a little gap after the word
+“suitcase.”
+
+31
+00:01:26,625 --> 00:01:29,250
+[First mix]
+Walking into a hotel with a suitcase.
+
+32
+00:01:29,333 --> 00:01:30,625
+[Low hum]
+
+33
+00:01:31,625 --> 00:01:34,250
+[Suspense mix]
+Walking into a hotel with a suitcase.
+
+34
+00:01:34,333 --> 00:01:35,667
+[Metallic swell over a pulse]
+
+35
+00:01:37,208 --> 00:01:40,417
+In the second version, the pulse
+carries on underneath the voice,
+
+36
+00:01:40,750 --> 00:01:42,958
+and the metal lands right in that gap.
+
+37
+00:01:43,958 --> 00:01:45,917
+The same trick works in reverse.
+
+38
+00:01:46,625 --> 00:01:49,583
+Just before the answer,
+we pull the sound away.
+
+39
+00:01:50,583 --> 00:01:52,250
+For the story of Grace’s family,
+
+40
+00:01:52,417 --> 00:01:55,750
+the pulse disappears,
+and the piano takes over.
+
+41
+00:01:56,625 --> 00:01:59,583
+Our first cover made the suitcase
+look like an advert.
+
+42
+00:02:00,167 --> 00:02:01,958
+We went back to the lift camera,
+
+43
+00:02:02,208 --> 00:02:04,708
+obscured one face, and kept the time.
+
+44
+00:02:05,917 --> 00:02:08,958
+That gave us half of the title,
+right there in the picture.
+
+45
+00:02:09,542 --> 00:02:12,000
+The Murder Between Two Timestamps.
+
+46
+00:02:14,042 --> 00:02:16,000
+Here’s where the next film starts.
+
+47
+00:02:16,375 --> 00:02:19,167
+Three big changes and five small ones.
+
+48
+00:02:20,417 --> 00:02:22,167
+We try them out before production
+
+49
+00:02:22,417 --> 00:02:24,750
+and keep a sample
+of what actually worked.
+
+50
+00:02:26,500 --> 00:02:28,583
+Then we check them again
+in the finished cut
+
+51
+00:02:28,958 --> 00:02:31,125
+and leave a record for the next editor.
+
+52
+00:02:31,333 --> 00:02:33,667
+[Piano fades]

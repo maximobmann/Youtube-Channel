@@ -1,0 +1,26 @@
+{
+  "timebase": "24/1",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "brand_review": "The paired graphic appears on the title and closing cards. Check the shared fades during playback.",
+  "brand_spans": [
+    {
+      "label": "Process title",
+      "first": 165,
+      "stop": 231,
+      "x": 142,
+      "y": 123,
+      "diameter": 86
+    },
+    {
+      "label": "End card",
+      "first": 3534,
+      "stop": 3656,
+      "x": 716,
+      "y": 254,
+      "diameter": 124
+    }
+  ]
+}

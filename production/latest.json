@@ -1,0 +1,13 @@
+{
+  "id": "room-308",
+  "title": "The Murder Between Two Timestamps",
+  "brief": "production/room-308/README.md",
+  "walkthrough": "production/room-308/process.mp4",
+  "baseline": "21:41 cover, revised suspense mix, paired channel mark",
+  "transcript": "production/room-308/transcript.md",
+  "workflow": "production/workflow/README.md",
+  "shot_list": "production/room-308/shots.csv",
+  "source_list": "production/room-308/sources.csv",
+  "brand_guide": "brand/README.md",
+  "mark": "brand/seam-lockup.png"
+}

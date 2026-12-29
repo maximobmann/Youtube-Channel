@@ -1,0 +1,26 @@
+{
+  "timebase": "24/1",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "brand_review": "Check the recorder opening and the last credit, including the fades on both.",
+  "brand_spans": [
+    {
+      "label": "Opening",
+      "first": 24,
+      "stop": 106,
+      "x": 164,
+      "y": 353,
+      "diameter": 110
+    },
+    {
+      "label": "Credits",
+      "first": 15700,
+      "stop": 15840,
+      "x": 772,
+      "y": 192,
+      "diameter": 96
+    }
+  ]
+}
