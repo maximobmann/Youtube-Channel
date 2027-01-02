@@ -1,5 +1,12 @@
 # Channel production references
 
+## Standing rule · Every video runs 8 to 12 minutes
+
+**Plan, write and cut every new video to finish between 8 and 12 minutes, with the intro and end screen included.** The owner set this rule on January 2, 2027 to save narration credits while the channel is small. It stays until the channel has substantial viewership, and only the owner lifts it.
+
+- Write about 5,600 to 8,400 characters of narration. The narrator uses roughly 700 characters per minute of finished film.
+- Time a rough version before recording. If it runs over 12 minutes, cut the script first. Record the final narration once, then redo only the weak lines.
+
 ## Start here for a new video
 
 1. Read [the latest cut](production/latest.json), its linked brief and [the episode workflow](production/workflow/README.md) before planning a new film. For “latest video”, “Room 308”, “Grace Millane”, “the two timestamps” or “the improved one”, use [The Murder Between Two Timestamps](production/room-308/README.md). The [narrated MP4](production/room-308/process.mp4), [searchable transcript](production/room-308/transcript.md), [111 shots](production/room-308/shots.csv) and [mix notes](production/room-308/README.md#hear-the-difference) record how it was made. Use the revised suspense mix and 21:41 cover as the reference.

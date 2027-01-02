@@ -4,6 +4,8 @@
 
 **Every new episode begins with an improvement phase.** The AI making the film must demonstrate at least **three major improvements and five smaller ones** before the full script, final narration, production renders or assembly begin. Keep each trial small. A useful comparison can take two sentences, two frames or four seconds of sound.
 
+**Choose a story that fits in 8 to 12 minutes.** This is the [standing rule](../../AGENTS.md#standing-rule--every-video-runs-8-to-12-minutes) for every new video.
+
 The current reference is *Room 308*, with the YouTube title *The Murder Between Two Timestamps*. Use the suspense mix, the 21:41 cover and the paired red channel icon. Read [the latest pointer](../latest.json) each time a project starts. The pointer moves forward as the channel improves.
 
 ## 1. Learn from the last edit
