@@ -12,6 +12,8 @@ The red light around a hotel door becomes the frame around a suitcase. [Inside t
 
 ## Making the next episode
 
+**Every video runs 8 to 12 minutes until the channel has substantial viewership.** [Read the standing rule](AGENTS.md#standing-rule--every-video-runs-8-to-12-minutes)
+
 **[Start the improvement phase](production/workflow/README.md)** · [Eight examples](production/workflow/examples.md) · [Plan template](production/workflow/plan.json) · [Latest reference](production/latest.json)
 
 Before full production the AI must test three major changes across story, picture and sound and five smaller changes. Each needs its own comparison and result. Run `./video plan NAME` to start. Run `./video preflight NAME` before production and `./video review NAME MOVIE` after the final cut.
@@ -69,7 +71,7 @@ The subjects can range from aviation and internet infrastructure to history, eng
 
 ## Format to test
 
-- **Length** — Start around 10–15 minutes. End sooner if the question is answered.
+- **Length** — 8 to 12 minutes, with the intro and end screen included. [This is a standing rule](AGENTS.md#standing-rule--every-video-runs-8-to-12-minutes).
 - **Voice** — Calm, curious and conversational. Assume a smart viewer with no technical background. Introduce jargon only when it helps explain something.
 - **Look** — Dark backgrounds, warm white type, one accent color for the important detail. Mix archival material, maps, simple diagrams and occasional cinematic 3D reconstructions.
 - **Sound** — Keep the words clear over a layered score, room sound and timed accents. Let a recurring sound disappear just before a reveal.
